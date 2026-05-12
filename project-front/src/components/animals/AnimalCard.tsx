@@ -16,6 +16,7 @@ export function AnimalCard({
   const title = animal.breedLabel ?? animal.kind ?? "품종 정보 없음";
   const similarityScore = (() => {
     const value = animal.scores.total;
+
     if (typeof value !== "number" || Number.isNaN(value)) return undefined;
     if (value >= 0 && value <= 1) return `${Math.round(value * 100)}%`;
     if (value > 1 && value <= 100) return `${Math.round(value)}%`;
@@ -77,7 +78,19 @@ export function AnimalCard({
         ) : null}
 
         <div className="card-actions">
-          <button onClick={() => onOpen(animal)} type="button">
+          {/* <button onClick={() => onOpen(animal)} type="button">
+            자세히 보기
+          </button> */}
+          <button
+            onClick={() =>
+              window.open(
+                `https://nyangmong.com/stray/detail/${animal.id}`,
+                "_blank",
+                "noopener,noreferrer",
+              )
+            }
+            type="button"
+          >
             자세히 보기
           </button>
           {animal.noticeUrl ? (

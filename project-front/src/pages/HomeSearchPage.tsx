@@ -183,7 +183,11 @@ export function HomeSearchPage({
       ? filters.breed
       : [filters.breed];
     const normalizedBreedValues = breedValues
-      .map((value) => String(value ?? "").trim().toLowerCase())
+      .map((value) =>
+        String(value ?? "")
+          .trim()
+          .toLowerCase(),
+      )
       .filter(Boolean);
 
     // 품종을 고르지 않았거나(전체 품종), 기타를 선택한 경우 유사도는 의미가 약해 숨김.
@@ -430,7 +434,7 @@ export function HomeSearchPage({
           items={strayCards}
           onReachEnd={loadStrayRail}
           status={strayRail.status}
-          title="따뜻하게 기다리는 친구"
+          title="따뜻함을 기다리는 아이"
         />
 
         <div className="main-column">
@@ -445,7 +449,7 @@ export function HomeSearchPage({
               role="tab"
               type="button"
             >
-              채팅으로 찾기
+              채팅으로 추천받기
             </button>
             <button
               aria-selected={searchMode === "filter"}
@@ -453,7 +457,7 @@ export function HomeSearchPage({
               role="tab"
               type="button"
             >
-              조건으로 찾기
+              빠르게 추천받기
             </button>
             <button
               aria-selected={searchMode === "recommend"}
@@ -461,7 +465,7 @@ export function HomeSearchPage({
               role="tab"
               type="button"
             >
-              AI 품종 추천
+              품종 추천받기
             </button>
           </div>
 
@@ -511,7 +515,7 @@ export function HomeSearchPage({
               <div className="state-card">
                 {searchMode === "chat" ? (
                   <>
-                    <h2>자연스럽게 말하면 조건을 찾아드릴게요</h2>
+                    <h2>찾는 아이를 설명해주시면 예쁜 아이들을 보여드릴게요</h2>
                     <p>
                       예시는 “경기도에서 말라뮤트 찾아줘”처럼 입력해도 됩니다.
                     </p>
@@ -647,9 +651,7 @@ export function HomeSearchPage({
                       <button
                         disabled={page === pageCount}
                         onClick={() =>
-                          setPage((current) =>
-                            Math.min(current + 1, pageCount),
-                          )
+                          setPage((current) => Math.min(current + 1, pageCount))
                         }
                         type="button"
                       >

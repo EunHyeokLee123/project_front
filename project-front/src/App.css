@@ -640,7 +640,7 @@
 }
 
 .breed-summary-card span {
-  color: var(--muted);
+  color: rgba(0, 0, 0, 0.8);
 }
 
 .breed-summary-card ul {

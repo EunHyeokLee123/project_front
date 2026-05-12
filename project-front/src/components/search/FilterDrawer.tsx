@@ -87,8 +87,8 @@ export function FilterDrawer({
 
       <form className="filter-panel" onSubmit={submit}>
         <div className="panel-title">
-          <p>조건으로 찾기</p>
-          <h2>지역과 종을 골라 바로 검색</h2>
+          <p>필터로 찾기</p>
+          <h2>필터로 아이들을 빠르게 추천받기</h2>
         </div>
 
         <fieldset>

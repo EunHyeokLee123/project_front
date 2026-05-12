@@ -22,8 +22,8 @@ export function SearchComposer({
   return (
     <section className="composer" aria-labelledby="composer-title">
       <div className="section-heading">
-        <p>지역, 종, 색상으로 찾기</p>
-        <h1 id="composer-title">보호 중인 아이를 간단히 찾아보세요</h1>
+        <p>지역, 품종, 색상으로 추천 받기</p>
+        <h1 id="composer-title">새로운 가족을 찾는 아이들을 추천해드립니다</h1>
       </div>
 
       <p className="composer-guide">

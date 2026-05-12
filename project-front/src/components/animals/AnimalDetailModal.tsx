@@ -67,7 +67,7 @@ export function AnimalDetailModal({ animal, onClose }: AnimalDetailModalProps) {
 
         <div className="modal-content">
           <div className="section-heading">
-            <p>{animal.id}</p>
+            {/* <p>{animal.id}</p> */}
             <h2>{animal.breedLabel ?? animal.kind ?? "상세 정보"}</h2>
           </div>
 
